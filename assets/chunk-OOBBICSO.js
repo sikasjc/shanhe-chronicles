@@ -1,0 +1,1 @@
+function o(){if(typeof window>"u")return!1;let i=window.matchMedia?.("(pointer: coarse)")?.matches,n=Math.min(window.innerWidth||9999,window.innerHeight||9999)<=768,e=typeof navigator<"u"&&/Mobi|Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent||"");return!!(i||e||n)}export{o as a};
